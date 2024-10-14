@@ -3,7 +3,8 @@
 * Date de naissance
 * Lieu de naissance 
 * Origine 
-* Formation
+* Carrière avant la guerre 
+* Survivant ou non à la guerre
 * Date de décès
 * Cause de décès
 
@@ -14,7 +15,10 @@
 * Théâtre d'opération
 * Date d'entrée en service
 * Date de fin de service
-* Nombre de victoires
+* Nombre total de victoires
 * Modèle(s) d'avion(s) utilisé(s)
+* Type d'avion (chasseur, bombardier ...)
 * Victoires par avion
 * Distinctions militaires 
+* Date de la première victoire
+* Date de la dernière victoire 
