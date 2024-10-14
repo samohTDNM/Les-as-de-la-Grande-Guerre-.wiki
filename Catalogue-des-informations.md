@@ -7,6 +7,7 @@
 * Survivant ou non à la guerre
 * Date de décès
 * Cause de décès
+
 **Information militaire**
 * Unité
 * Grade
