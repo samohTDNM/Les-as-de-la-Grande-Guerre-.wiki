@@ -12,6 +12,7 @@
 **Information militaire**
 * Unité
 * Grade
+* Intégration dans quelle armée 
 * Théâtre d'opération
 * Date d'entrée en service
 * Date de fin de service
