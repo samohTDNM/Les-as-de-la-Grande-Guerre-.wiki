@@ -4,7 +4,7 @@
 * Lieu de naissance 
 * Origine
 * Nationalité
-* Carrière avant la guerre 
+* Carrière avant l'aviation 
 * Survivant ou non à la guerre
 * Date de décès
 * Cause de décès
