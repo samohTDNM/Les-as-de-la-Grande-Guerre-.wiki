@@ -2,7 +2,7 @@
 
 **Phase Exploratoire**
 
-[Problématique / Questionnements](https://github.com/samohTDNM/Les-as-de-la-Grande-Guerre-/wiki/Probl%C3%A9matique---Questionnements)
+[Problématique / Questionnements](https://github.com/samohTDNM/Les-as-de-la-Grande-Guerre-/wiki/Probl%C3%A9matique--et-questionnements)
 
 [Liste des as de la Première Guerre mondiale ](https://github.com/samohTDNM/Les-as-de-la-Grande-Guerre-/wiki/Liste-des-as-de-la-Premi%C3%A8re-Guerre-mondiale)
 
