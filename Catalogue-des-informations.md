@@ -19,7 +19,6 @@
 * Nombre total de victoires
 * Modèle(s) d'avion(s) utilisé(s)
 * Type d'avion (chasseur, bombardier ...)
-* Victoires par avion
 * Distinctions militaires 
 * Date de la première victoire
 * Date de la dernière victoire 
