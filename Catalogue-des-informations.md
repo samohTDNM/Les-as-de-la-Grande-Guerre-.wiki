@@ -9,6 +9,7 @@
 * Cause de décès
 
 
+
 **Information militaire**
 * Unité
 * Grade
