@@ -1,7 +1,6 @@
 # **Les as de la Grande Guerre**
 
-
-**Phase Exploratoire **
+**Phase Exploratoire**
 
 [Problématique / Questionnements](https://github.com/samohTDNM/Les-as-de-la-Grande-Guerre-/wiki/Probl%C3%A9matique---Questionnements)
 
