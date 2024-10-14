@@ -2,7 +2,8 @@
 * Nom 
 * Date de naissance
 * Lieu de naissance 
-* Origine 
+* Origine
+* Nationalité
 * Carrière avant la guerre 
 * Survivant ou non à la guerre
 * Date de décès
