@@ -1,4 +1,4 @@
-**Personne**
+# **Personne**
 * Nom 
 * Date de naissance
 * Lieu de naissance 
@@ -9,7 +9,7 @@
 * Date de décès
 * Cause de décès
 
-**Information militaire**
+# **Information militaire**
 * Unité
 * Grade
 * Intégration dans quelle armée 
