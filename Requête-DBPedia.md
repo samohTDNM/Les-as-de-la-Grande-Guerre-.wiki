@@ -6,7 +6,7 @@
 
 > SELECT DISTINCT ?thing_1 ?birthDate
 > WHERE { ?thing_1 dbo:militaryBranch dbr:Luftstreitkräfte .
->     OPTIONAL { 
->                ?thing_1 dbo:birthYear ?birthDate .
->                }
->       }
+>      OPTIONAL { 
+>                 ?thing_1 dbo:birthYear ?birthDate .
+>                 }
+>        }
