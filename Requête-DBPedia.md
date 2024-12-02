@@ -32,6 +32,10 @@ WHERE {
     {
         dbr:List_of_World_War_I_flying_aces_from_Austria-Hungary ?p ?o1.
     }
+    UNION
+    {
+        dbr:List_of_World_War_I_aces_from_Canada ?p ?o1.
+    }
 
     ?o1 a dbo:Person;
         dbp:birthDate | dbo:birthDate ?birthDate;
