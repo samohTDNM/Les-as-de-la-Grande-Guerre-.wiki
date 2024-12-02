@@ -2,6 +2,7 @@
 
 
 Il n'existe pas une liste complète des as de la Première Guerre mondiale. En réalité, les listes sont faites par pays, il faut donc les joindres.
+De manière générale, les listes DBPedia sont très fragmentaires. 
 
 
 
