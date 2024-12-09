@@ -77,7 +77,7 @@ La liste est néanmoins très longue. Voici un simple exemple de comment utilise
 
 En plus, voici une simple requête SQL qui peut être utilisée pour déterminer le nombre de naissances par années: 
 
-                       SELECT birthYear, COUNT(*) AS eff
-                        FROM German_aces
-                        GROUP BY birthYear
-                        ORDER BY COUNT(*);
+            SELECT birthYear, COUNT(*) AS eff
+            FROM German_aces
+            GROUP BY birthYear
+            ORDER BY COUNT(*);
