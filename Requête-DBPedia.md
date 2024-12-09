@@ -5,7 +5,7 @@ Il n'existe pas une liste complète des as de la Première Guerre mondiale. En r
 
 
 
-           PREFIX dbr: <http://dbpedia.org/resource/>
+            PREFIX dbr: <http://dbpedia.org/resource/>
             PREFIX dbp: <http://dbpedia.org/property/>
             PREFIX dbo: <http://dbpedia.org/ontology/>
             PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -51,8 +51,12 @@ Il n'existe pas une liste complète des as de la Première Guerre mondiale. En r
             ORDER BY ?birthYear
 
 
+Cette query nous permet de compter le nombre total d'individu que nous avons regrouper dans la table "total_aces":
 
-La liste est néanmoins très longue. Voici un simple exemple de comment utiliser la même requête pour une seule nation (allemagne):
+        SELECT COUNT(*) AS total_individuals
+        FROM total_aces ;
+
+La liste est alors trop longue (1020 individus). Il convient de créer des tables par nation belligérante.  Voici un simple exemple de comment utiliser la même requête DBpedia pour une seule nation (Allemagne):
 
             PREFIX dbr: <http://dbpedia.org/resource/>
             PREFIX dbp: <http://dbpedia.org/property/>
