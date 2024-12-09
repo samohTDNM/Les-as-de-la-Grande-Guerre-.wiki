@@ -81,3 +81,13 @@ En plus, voici une simple requête SQL qui peut être utilisée pour déterminer
             FROM German_aces
             GROUP BY birthYear
             ORDER BY COUNT(*);
+
+Ainsi qu'une autre autre qui permet de vérifier qu'il n'y ait pas de doublon: 
+
+
+        SELECT name, COUNT(*) AS occurrences
+        FROM German_aces
+        GROUP BY name
+        HAVING COUNT(*) > 1;
+
+Comme le résultat est nul, il n'y a pas de doublon 
