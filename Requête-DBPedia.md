@@ -103,6 +103,6 @@ Il existe également un nombre d'individus pour lesquels la date de naissance n'
         FROM total_aces
         WHERE birthYear IS NULL OR birthYear = '';
 
-Nous arrivons alors à seulement 26 individus. 
+Nous arrivons alors à seulement 26 individus (26 lignes, pas besoin d'utiliser COUNT).
 
 
