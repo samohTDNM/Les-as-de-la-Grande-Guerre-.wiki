@@ -99,10 +99,10 @@ Comme le résultat est nul, il n'y a pas de doublon
 
 Il existe également un nombre d'individus pour lesquels la date de naissance n'est pas notée, avec ce code appliqué à la base total, le nombre peut être déterminé: 
 
-        SELECT birthYear, COUNT(*) AS eff
+        SELECT name
         FROM total_aces
-        WHERE birthYear IS NULL
-        GROUP BY birthYear
-        ORDER BY COUNT(*);
+        WHERE birthYear IS NULL OR birthYear = '';
+
+Nous arrivons alors à seulement 26 individus. 
 
 
