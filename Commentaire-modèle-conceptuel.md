@@ -1,1 +1,1 @@
-![]("C:\UniNe\Master année 1\humanité numérique\bases_sqlite\Les-as-de-la-Grande-Guerre-\modele_conceptuel_as.drawio.png")Ce document contient le commentaire du modèle conceptuel 
+Ce document contient le commentaire du modèle conceptuel 
