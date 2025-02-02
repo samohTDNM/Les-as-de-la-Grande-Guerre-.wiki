@@ -1,5 +1,7 @@
 # **Les as de la Grande Guerre**
 
+Ce projet vise à étudier les as de la Première Guerre mondiale, cet à dire les hommes qui ont obtenu cinq ou plus victoires aériennes. L'objectif est de se concentrer principalement sur leur profil, afin de déterminer si un motif particulier se distingue.
+
 **Phase Exploratoire**
 
 [Problématique / Questionnements](https://github.com/samohTDNM/Les-as-de-la-Grande-Guerre-/wiki/Probl%C3%A9matique--et-questionnements)
