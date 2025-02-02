@@ -11,3 +11,5 @@ Ce projet vise à étudier les as de la Première Guerre mondiale, c'est-à-dire
 [Catalogue des informations ](https://github.com/samohTDNM/Les-as-de-la-Grande-Guerre-/wiki/Catalogue-des-informations)
 
 [Requête DBpedia](https://github.com/samohTDNM/Les-as-de-la-Grande-Guerre-/wiki/Requ%C3%AAte-DBPedia)
+
+[Commentaire modèle conceptuel](https://github.com/samohTDNM/Les-as-de-la-Grande-Guerre-/wiki/Commentaire-mod%C3%A8le-conceptuel
