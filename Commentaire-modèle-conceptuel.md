@@ -1,1 +1,1 @@
-,,
+Ce document contient le commentaire du modèle conceptuel 
