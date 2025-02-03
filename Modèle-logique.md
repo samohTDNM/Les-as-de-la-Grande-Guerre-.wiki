@@ -1,4 +1,5 @@
-# Voici la transcription sous forme relationnelle du modèle conceptuel:
+# Modèle logique
+## Retranscription du modèle conceptuel sous forme relationnelle: 
 
 person(pk_person, name, occupation_before, nationality, victories)
 
