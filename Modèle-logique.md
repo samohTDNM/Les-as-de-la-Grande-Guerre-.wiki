@@ -1,4 +1,4 @@
-Voici la transcription sous forme relationnelle du modèle conceptuel
+`Voici la transcription sous forme relationnelle du modèle conceptuel:`
 
 person(pk_person, name, occupation_before, nationality, victories)
 
