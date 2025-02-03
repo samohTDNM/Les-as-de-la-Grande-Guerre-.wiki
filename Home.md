@@ -18,9 +18,9 @@ Plus loin, la même démarche sera appliquée à la question des potentiels fact
 [Catalogue des informations ](https://github.com/samohTDNM/Les-as-de-la-Grande-Guerre-/wiki/Catalogue-des-informations)
 
 
-[Commentaire modèle conceptuel](https://github.com/samohTDNM/Les-as-de-la-Grande-Guerre-/wiki/Commentaire-mod%C3%A8le-conceptuel)
+[Modèle conceptuel et commentaires](https://github.com/samohTDNM/Les-as-de-la-Grande-Guerre-/wiki/Commentaire-mod%C3%A8le-conceptuel)
 
-[modèle logique]()
+[Modèle logique]()
 
 [Requête DBpedia](https://github.com/samohTDNM/Les-as-de-la-Grande-Guerre-/wiki/Requ%C3%AAte-DBPedia)
 
