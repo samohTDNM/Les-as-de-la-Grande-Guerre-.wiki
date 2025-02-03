@@ -25,3 +25,9 @@
 * Emblème 
 
 # **Victoires**
+Date
+Lieu
+Avion occupé
+Avion ennemi
+Nom occupant
+Résulat engagement 
