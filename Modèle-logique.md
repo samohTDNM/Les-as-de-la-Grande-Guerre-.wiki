@@ -1,8 +1,8 @@
 ### Retranscription du modèle conceptuel sous forme relationnelle: 
 
-person(pk_person, name, occupation_before, nationality, victories)
+person (pk_person, name, occupation_before, nationality, victories)
 
-appellation(pk_appellation, nickname, fk_person)
+appellation (pk_appellation, nickname, fk_person)
 
 birth (pk_birth, place_birth, date_birth, nation_birth, fk_person)
 
