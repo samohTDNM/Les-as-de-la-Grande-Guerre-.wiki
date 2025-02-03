@@ -7,8 +7,7 @@ Ce dépôt a comme objectif d'appliquer à cette liste d'individus plutôt épar
 
 
 L'objectif est de se concentrer principalement sur leur profil, afin de déterminer si un motif particulier se distingue.
-
-Dans son état définitif, l'idée serait donc d'avoir une problématique en deux partie. La première utiliserait les bases de la démarche prosopographique. En se concentrant sur une listes distinctes d'individus, elle chercherait à mettre en avant  
+Plus loin, la même démarche sera appliquée à la question des potentiels facteurs régissant leur succès. 
 
 # **Tables des matières**
 
