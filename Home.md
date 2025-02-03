@@ -20,4 +20,4 @@ Dans son état définitif, l'idée serait donc d'avoir une problématique en deu
 
 [Requête DBpedia](https://github.com/samohTDNM/Les-as-de-la-Grande-Guerre-/wiki/Requ%C3%AAte-DBPedia)
 
-[notebooks Jupyter et distribution dans le temps]
+[notebooks Jupyter et distribution dans le temps]()
