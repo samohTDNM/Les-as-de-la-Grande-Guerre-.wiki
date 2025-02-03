@@ -1,4 +1,3 @@
-# Modèle logique
 ## Retranscription du modèle conceptuel sous forme relationnelle: 
 
 person(pk_person, name, occupation_before, nationality, victories)
