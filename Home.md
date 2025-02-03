@@ -1,6 +1,11 @@
 # **Les as de la Grande Guerre**
 
-Ce projet vise à étudier les as de la Première Guerre mondiale, c'est-à-dire les pilotes ayant obtenu cinq victoires aériennes ou plus. 
+Généralement considérée comme la première guerre moderne, la Première Guerre mondiale (ou "Grande Guerre") vit le développement d'un grand nombre de nouvelles technologies meurtrières. Parmi elles, l'aviation, évoluant sur l'innnovation des "Wright brothers" en 1903.
+
+Malgré la violence des combats, l'imaginaire du public est stimulé par l'apparition d'un nouveau type de combattant: l'as aérien. Associés à des "chevaliers du ciel" domptant leurs montures, il s'agit des pilotes ayant obtenu cinq victoires aériennes ou plus.
+Ce dépôt a comme objectif d'appliquer à cette liste d'individus plutôt éparses, une approche prosopographique. 
+
+
 L'objectif est de se concentrer principalement sur leur profil, afin de déterminer si un motif particulier se distingue.
 
 Dans son état définitif, l'idée serait donc d'avoir une problématique en deux partie. La première utiliserait les bases de la démarche prosopographique. En se concentrant sur une listes distinctes d'individus, elle chercherait à mettre en avant  
