@@ -18,7 +18,8 @@ Maintenant que cette introduction a été faite, voici certaines précisions qua
 
 1.) La grande partie du travail s'articule autour des victoires aériennes. J'expliquerai plus en détail ses caractéristiques à travers le modèle logique.
 
-2.) Le choix a été fait de séparer la mort des propriétés de la personne.  
+### Birth et Death
+Le choix a été fait de séparer la naissance et la mort en des classes séparées. La raison principale et d'ainsi ne pas surcharger la table "person" et potentiellement favoriser les analyses. Par exemple, pour la mort, la cause peut être plus facilement distinguée,  et ainsi plus aisément séparer ceux morts de causes naturelles ou par combat. De manière générale, tout peut de toute façon être réorganisé si nécessaire avec des vues SQL.   
 
 ### Aerial victory et unit
 La relation entre "aerial victory" et unit est de o..n à 1. En effet une unité, listé pour des raisons de "membership" peut n'être associée à aucune victoire des as. A l'inverse, une victoire a lieu au sein d'une unité bien définie. 
