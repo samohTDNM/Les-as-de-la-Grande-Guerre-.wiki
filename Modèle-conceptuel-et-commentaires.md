@@ -23,7 +23,9 @@ Aussi, bien que peu probable, une certaine mort peut impacter plusieurs personne
 
 
 ### Aerial victory et aircraft
-La situation ici est potentiellement assez particulière. Il s'agit de la double relation entre aerial victory et aircraft. En effet, dans le cadre d'une victoire, il existe évidemment l'appareil du vainqueur ainsi que celui du vaincu. Tous deux issus de la table "aircraft", nous avons donc deux flèches avec une relation néanmoins opposée: "used in" pour l'avion du vainqueur" et "shotdown in" pour celui du vaincu.
+A noté que nécessitant minimum cinq victoires pour être un As, la relation de personne à aerial victory est de 1 à 5..n. 
+
+Par contre, la situation ici est potentiellement assez particulière. Il s'agit de la double relation entre aerial victory et aircraft. En effet, dans le cadre d'une victoire, il existe évidemment l'appareil du vainqueur ainsi que celui du vaincu. Tous deux issus de la table "aircraft", nous avons donc deux flèches avec une relation néanmoins opposée: "used in" pour l'avion du vainqueur" et "shotdown in" pour celui du vaincu.
 
 ### Aerial victory et unit
 La relation est ici très similaire à celle entre victory et aircraft. Il faut en effet indiquer le lien avec l'unité du vainqueur et celle du vaincu.
@@ -48,4 +50,4 @@ Une classe appellation a été construite pour y classer les différents surnoms
 Bien que ne correspondant pas exactement aux réponses nécessaires à la problématique, la question des décorations a été précisée. La raison principale est qu'il s'agit d'informations indiquées sur Wikipedia et qu'une analyse pourrait potentiellement les rendre pertinentes.
 
 
-## Exemple du Baron rouge
+
