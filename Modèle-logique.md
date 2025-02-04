@@ -24,7 +24,11 @@ award_event (pk_award_event, date_award_event, fk_person, fk_award)
 
 ### Commentaires
 
-La table centrale est sans équivoque celle de "aerial victory". Ceci est notamment dû au nombre élevé de clefs étrangère. En effet, c'est ici que la majorité des autres tables font sens. Il a été choisi de lister le nom des ennemis et non pas d'utiliser une clef étrangère. Ceci s'explique par le fait que beaucoup de "victimes" ne sont pas des as et ne se retrouvent donc pas dans la liste. Aussi, il a été choisi de citer les ennemis sont la forme de propriété. Le choix s'explique par le fait qu'il s'agit généralement de une ou deux personnes, presque jamais plus. Le cas échéant, la table pour être "nettoyée" par une vue. 
+La table centrale du modèle est "Aerial Victory", en raison du nombre élevé de clés étrangères qui y sont référencées. C'est cette table qui structure et relie les autres entités, lui conférant un rôle clé dans l'organisation des données.
+
+Il a été décidé d’enregistrer directement les noms des pilotes ennemis, plutôt que d'utiliser une clé étrangère. Cette approche se justifie par le fait que la plupart des pilotes abattus n'étaient pas des As et n’apparaissent donc pas dans la liste des pilotes enregistrés.
+
+De plus, les ennemis sont stockés sous forme de propriétés individuelles plutôt qu'en relation, car une victoire implique généralement un ou deux adversaires, rarement plus. Dans les cas exceptionnels où le nombre d'ennemis dépasserait cette limite, une vue pourrait être utilisée pour organiser et optimiser les données sans altérer la structure initiale.
 
 
 
