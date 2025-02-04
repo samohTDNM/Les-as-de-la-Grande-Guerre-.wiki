@@ -18,13 +18,15 @@ Maintenant que cette introduction a été faite, voici certaines précisions qua
 
 
 ### Birth et Death
-Le choix a été fait de séparer la naissance et la mort en des classes séparées. La raison principale et d'ainsi ne pas surcharger la table "person" et potentiellement favoriser les analyses. Par exemple, pour la mort, la cause peut être plus facilement distinguée,  et ainsi plus aisément séparer ceux morts de causes naturelles ou par combat. De manière générale, tout peut de toute façon être réorganisé si nécessaire avec des vues SQL.   
+Le choix a été fait de séparer la naissance et la mort en des classes séparées. La raison principale et d'ainsi ne pas surcharger la table "person" et potentiellement favoriser les analyses. Par exemple, pour la mort, la cause peut être plus facilement distinguée,  et ainsi plus aisément séparer ceux morts de causes naturelles ou par combat. De manière générale, tout peut de toute façon être réorganisé si nécessaire avec des vues SQL.
+Aussi, bien que peu probable, une certaine mort peut impacter plusieurs personnes et même chose pour la naissance.   
 
-### Aerial victory et unit
-La relation entre "aerial victory" et unit est de o..n à 1. En effet une unité, listé pour des raisons de "membership" peut n'être associée à aucune victoire des as. A l'inverse, une victoire a lieu au sein d'une unité bien définie. 
 
 ### Aerial victory et aircraft
-La situation ici potentiellement assez particulière est la double relation entre aerial victory et aircraft. En effet, dans le cadre d'une victoire, il existe évidemment l'appareil du vainqueur ainsi que celui du vaincu. Tous deux issus de la table "aircraft", nous avons donc deux flèches avec une relation néanmoins opposée: "
+La situation ici est potentiellement assez particulière. Il s'agit de la double relation entre aerial victory et aircraft. En effet, dans le cadre d'une victoire, il existe évidemment l'appareil du vainqueur ainsi que celui du vaincu. Tous deux issus de la table "aircraft", nous avons donc deux flèches avec une relation néanmoins opposée: "used in" pour l'avion du vainqueur" et "shotdown in" pour celui du vaincu.
+
+### Aerial victory et unit
+La relation est ici très similaire à celle entre victory et aircraft. Il faut en effet indiquer le lien avec l'unité du vainqueur et celle du vaincu.
 
 ### Pas de classe "Geographical_place
 Le choix a été délibérément fait de ne pas créer une table séparée pour les éléments géographiques. La raison en est simple : éviter une table excessivement longue.
