@@ -1,4 +1,4 @@
-### Ce document contient le modèle conceptuel ainsi que des commentaires associés.
+Ce document contient le modèle conceptuel ainsi que des commentaires associés.
 
 ## Modèle conceptuel 
 ![Modèle Conceptuel](https://raw.githubusercontent.com/samohTDNM/Les-as-de-la-Grande-Guerre-/main/modele_conceptuel_as.drawio.png)
@@ -46,3 +46,6 @@ Une classe appellation a été construite pour y classer les différents surnoms
 
 ### Award et Award_event
 Bien que ne correspondant pas exactement aux réponses nécessaires à la problématique, la question des décorations a été précisée. La raison principale est qu'il s'agit d'informations indiquées sur Wikipedia et qu'une analyse pourrait potentiellement les rendre pertinentes.
+
+
+## Exemple du Baron rouge
