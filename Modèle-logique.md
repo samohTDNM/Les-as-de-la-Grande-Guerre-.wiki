@@ -32,6 +32,8 @@ Il a été décidé d’enregistrer directement les noms des pilotes ennemis, pl
 
 De plus, les ennemis sont stockés sous forme de propriétés individuelles plutôt qu'en relation, car une victoire implique généralement un ou deux adversaires, rarement plus. Dans les cas exceptionnels où le nombre d'ennemis dépasserait cette limite, une vue pourrait être utilisée pour organiser et optimiser les données sans altérer la structure initiale.
 
+En outre, cette surtout cette table (en plus de celle de person) qui permettrait de répondre à la problématique. 
+
 
 **2. Table "death"**
 
