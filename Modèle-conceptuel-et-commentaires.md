@@ -36,7 +36,7 @@ Dans l'optique de mener le projet à terme, il faut noter qu'il existe plus de 1
 À l'inverse, en intégrant ces lieux directement aux tables de naissance et de décès, les données restent plus claires, compréhensibles et facilement consultables.
 
 ### Membership et unit
-Comme l'exercice le demandait, il faut indiquer une temporalité. Ici, cela est fait autour de la classe membership qui indique une date de début est de fin. Celle-ci trouve son sens lorsque reliée à une unité. Concrètement, la liaison permet d'indiquer quand un pilote a rejoint une unité et quand il l'a quittée. La classe unit est séparée pour être plus facilement appliquée à d'autres classes.
+Comme l'exercice le demandait, il faut indiquer une temporalité. Ici, cela est fait autour de la classe membership qui indique une date de début et de fin. Celle-ci trouve son sens lorsque reliée à une unité. Concrètement, la liaison permet d'indiquer quand un pilote a rejoint une unité et quand il l'a quittée. La classe unit est séparée pour être plus facilement appliquée à d'autres classes.
 
 ### Appellation
 Une classe appellation a été construite pour y classer les différents surnoms des pilotes. Il s'agit pas la donnée la plus indispensable pour répondre à la problématique mais elle peut être très utile pour comprendre le sujet de ces alias. Une table distincte est d'ailleurs nécessaire car un pilote peut avoir plusieurs dénominations. 
