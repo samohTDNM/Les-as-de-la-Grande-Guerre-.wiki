@@ -23,5 +23,7 @@
 * Date
 * Lieu
 * Avion utilisé
+* Type d'avion (chasseur, bombardier)
+* spécifications de l'avion 
 * Avion ennemi
 * Nombre total de victoires
