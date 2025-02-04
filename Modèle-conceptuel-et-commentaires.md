@@ -19,4 +19,5 @@ Maintenant que cette introduction a été faite, voici certaines précisions qua
 
 2.) Le choix a été fait de séparer la mort des propriétés de la personne.  
 
-3.) La relation entre "aerial victory" et unit est de o..n à 1. En effet une unité, listé pour des raisons de "membership" peut n'être associée à aucune victoire des as. A l'inverse, une victoire a lieu au sein d'une unité bien définie. 
+### Aerial victory et unit
+La relation entre "aerial victory" et unit est de o..n à 1. En effet une unité, listé pour des raisons de "membership" peut n'être associée à aucune victoire des as. A l'inverse, une victoire a lieu au sein d'une unité bien définie. 
