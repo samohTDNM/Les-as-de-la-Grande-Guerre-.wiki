@@ -41,3 +41,4 @@ Une classe appellation a été construite pour y classer les différents surnoms
 
 
 ### Award et Award_event
+Bien que ne correspondant pas exactement aux réponses nécessaires à la problématique, la question des décorations a été précisée. La raison principale est qu'il s'agit d'informations indiquées sur Wikipedia et qu'une analyse pourrait potentiellement les rendre pertinentes.
