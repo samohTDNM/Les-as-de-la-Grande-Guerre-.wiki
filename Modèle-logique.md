@@ -1,12 +1,12 @@
 ### Retranscription du modèle conceptuel sous forme relationnelle: 
 
-person (pk_person, name, occupation_before, nationality, victories)
+person (pk_person, name, occupation_before, nationality, victories, fk_birth, fk_death)
 
 appellation (pk_appellation, nickname, fk_person)
 
-birth (pk_birth, place_birth, date_birth, nation_birth, fk_person)
+birth (pk_birth, place_birth, date_birth, nation_birth)
 
-death (pk_death, place_death, date_death, nation_death, cause_death, fk_person)
+death (pk_death, place_death, date_death, nation_death, cause_death)
 
 unit (pk_unit, unit_name, allegiance)
 
