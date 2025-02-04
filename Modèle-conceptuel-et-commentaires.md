@@ -23,7 +23,8 @@ Le choix a été fait de séparer la naissance et la mort en des classes sépar�
 ### Aerial victory et unit
 La relation entre "aerial victory" et unit est de o..n à 1. En effet une unité, listé pour des raisons de "membership" peut n'être associée à aucune victoire des as. A l'inverse, une victoire a lieu au sein d'une unité bien définie. 
 
-### Aerial victory et plane
+### Aerial victory et aircraft
+La situation ici potentiellement assez particulière est la double relation entre aerial victory et aircraft. En effet, dans le cadre d'une victoire, il existe évidemment l'appareil du vainqueur ainsi que celui du vaincu. Tous deux issus de la table "aircraft", nous avons donc deux flèches avec une relation néanmoins opposée: "
 
 ### Pas de classe "Geographical_place
 Le choix a été délibérément fait de ne pas créer une table séparée pour les éléments géographiques. La raison en est simple : éviter une table excessivement longue.
