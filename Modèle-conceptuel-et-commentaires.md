@@ -23,5 +23,13 @@ Le choix a été fait de séparer la naissance et la mort en des classes sépar�
 ### Aerial victory et unit
 La relation entre "aerial victory" et unit est de o..n à 1. En effet une unité, listé pour des raisons de "membership" peut n'être associée à aucune victoire des as. A l'inverse, une victoire a lieu au sein d'une unité bien définie. 
 
+### Pas de classe "Geographical_place
+Le choix a été délibérément fait de ne pas créer une table séparée pour les éléments géographiques. La raison en est simple : éviter une table excessivement longue.
+
+Dans l'optique de mener le projet à terme, il faut noter qu'il existe plus de 1 000 as de la Grande Guerre. Chacun ayant un lieu de naissance et un lieu de décès, cela signifie qu'une table dédiée aux emplacements pourrait contenir jusqu'à 2 000 entrées. Gérer cette table pour en extraire les clés étrangères à associer serait alors particulièrement complexe.
+
+À l'inverse, en intégrant ces lieux directement aux tables de naissance et de décès, les données restent plus claires, compréhensibles et facilement consultables.
+
+
 ### Appellation
 Une classe appellation a été construite pour y classer les différents surnoms des pilotes. Il s'agit pas la donnée la plus indispensable pour répondre à la problématique mais elle peut être très utile pour comprendre le sujet de ces alias. Une table distincte est d'ailleurs nécessaire car un pilote peut avoir plusieurs dénominations. 
