@@ -37,3 +37,9 @@ De plus, les ennemis sont stockés sous forme de propriétés individuelles plut
 
 La mort des individus a été séparée en tant que classe distincte. L'idée est que cela peut faciliter la divisation entre ceux mort pendant la guerre au combat et les autres.
 
+
+**3. Table "aircraft"**
+
+Il s'agit de la table la plus fournie en propriété. La personne ainsi que l'avion utilisé et ennemi sont le résultat d'une clef étrangère.
+Comme le pilote ennemi n'est pas forcément un as, il ne s'agit pas d'une foreign key "person". Le cas échéant, une vue peut être créée pour établit les as victimes d'autres as. 
+
