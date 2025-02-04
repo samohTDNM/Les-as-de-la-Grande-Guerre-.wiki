@@ -16,7 +16,6 @@ En conclusion, en tout cas en se basant uniquement sur Wikipedia, ce modèle est
 
 Maintenant que cette introduction a été faite, voici certaines précisions quant à la nature du modèle. 
 
-1.) La grande partie du travail s'articule autour des victoires aériennes. J'expliquerai plus en détail ses caractéristiques à travers le modèle logique.
 
 ### Birth et Death
 Le choix a été fait de séparer la naissance et la mort en des classes séparées. La raison principale et d'ainsi ne pas surcharger la table "person" et potentiellement favoriser les analyses. Par exemple, pour la mort, la cause peut être plus facilement distinguée,  et ainsi plus aisément séparer ceux morts de causes naturelles ou par combat. De manière générale, tout peut de toute façon être réorganisé si nécessaire avec des vues SQL.   
