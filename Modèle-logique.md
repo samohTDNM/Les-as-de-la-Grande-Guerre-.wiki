@@ -37,10 +37,4 @@ De plus, les ennemis sont stockés sous forme de propriétés individuelles plut
 En outre, cette surtout cette table (en plus de celle de person) qui permettrait de répondre à la problématique. 
 
 
-**2. Table "death"**
-
-La mort des individus a été séparée en tant que classe distincte. L'idée est que cela peut faciliter la divisation entre ceux mort pendant la guerre au combat et les autres.
-
-
-
 
