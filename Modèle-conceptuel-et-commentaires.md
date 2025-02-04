@@ -10,3 +10,11 @@ Le problème est la mise en application de ce modèle à l'ensemble des individu
 Quelques autres des autres as, tels que Billy Bishop ou Georges Guynemer permettent de réellement appliquer le modèle. 
 
 En conclusion, en tout cas en se basant uniquement sur Wikipedia, ce modèle est donc surtout un **idéal théorique**. 
+
+
+
+Maintenant que cette introduction a été faite, voici certaines précisions quant à la nature du modèle. 
+
+1.) La grande partie du travail s'articule autour des victoires aériennes. J'expliquerai plus en détail ses caractéristiques à travers le modèle logique.
+
+2.) Le choix a été fait de séparer la mort des propriétés de la personne.  
