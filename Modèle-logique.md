@@ -1,4 +1,6 @@
-### Retranscription du modèle conceptuel sous forme relationnelle: 
+### Retranscription du modèle conceptuel sous forme relationnelle
+Comme la majorité des explications a été présentée avec le modèle conceptuel, il s'agit ici de simplement développer la structure de la base de donnée.
+Nous pouvons simplement noter que les clefs étrangères, selon les consignes, sont indiquées lorsqu'on nous avons une relation de 1 à n.
 
 person (pk_person, name, occupation_before, nationality, victories, fk_birth, fk_death)
 
@@ -40,8 +42,5 @@ En outre, cette surtout cette table (en plus de celle de person) qui permettrait
 La mort des individus a été séparée en tant que classe distincte. L'idée est que cela peut faciliter la divisation entre ceux mort pendant la guerre au combat et les autres.
 
 
-**3. Table "aircraft"**
 
-Il s'agit de la table la plus fournie en propriété. La personne ainsi que l'avion utilisé et ennemi sont le résultat d'une clef étrangère.
-Comme le pilote ennemi n'est pas forcément un as, il ne s'agit pas d'une foreign key "person". Le cas échéant, une vue peut être créée pour établit les as victimes d'autres as. 
 
