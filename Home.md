@@ -24,4 +24,4 @@ Plus loin, la même démarche sera appliquée à la question des potentiels fact
 
 [Requête DBpedia](https://github.com/samohTDNM/Les-as-de-la-Grande-Guerre-/wiki/Requ%C3%AAte-DBPedia)
 
-[notebooks Jupyter et distribution dans le temps]()
+
