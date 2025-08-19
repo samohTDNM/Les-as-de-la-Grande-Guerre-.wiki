@@ -10,9 +10,9 @@ La deuxième partie, en réalité celle sur laquelle s'articule la recherche, co
 
 En conclusion, la démarche permet d'analyser en profondeur le profil des pilotes et les aspects plus techniques de leur victoire. Bien sûr, toute autre information disponible est également prise en compte pour préciser la situation. De plus, une étude complète ne traiterait pas ces deux parties comme distinctes, mais bien comme complémentaires.
 
-## Questionnements généraux 
-* Quel est leur profil (âge, lieu de naissance, formation etc.) ?
-* Quel pays en a eu le plus et combien de victoires ?
+## Questions de recherche
+* Y a-t-il une corrélation entre pays d’origine et nombre de décorations attribuées ?
+* Observe-t-on des différences entre cohortes de naissance (ex: nés avant 1890 vs après 1890) en termes de survie ou de durée de carrière pendant le conflit ?
 * Quel était le temps de survie moyen ? Quelles étaient les périodes de surmortalité ?
-* Quels avions / configurations retrouve-t-on le plus ?
-* Quelles unités ont-elles eu le plus de succès
+* Quelle est l’évolution dans le temps des remises de décorations (par année du conflit) et varie-t-elle selon les pays ?
+* Si l’on construit un réseau reliant les as par les décorations partagées, observe-t-on des regroupements structurés par pays ou par périodes du conflit ?
