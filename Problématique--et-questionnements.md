@@ -12,7 +12,8 @@ En conclusion, la démarche permet d'analyser en profondeur le profil des pilote
 
 ## Questions de recherche
 * Y a-t-il une corrélation entre pays d’origine et nombre de décorations attribuées ?
-* Observe-t-on des différences entre cohortes de naissance (ex: nés avant 1890 vs après 1890) en termes de survie ou de durée de carrière pendant le conflit ?
-* Quel était le temps de survie moyen ? Quelles étaient les périodes de surmortalité ?
+
+* Les as des Alliés et des Puissances centrales appartiennent-ils aux mêmes générations, ou observe-t-on un décalage dans leur profil d’âge à l’entrée en guerre ?
+
 * Quelle est l’évolution dans le temps des remises de décorations (par année du conflit) et varie-t-elle selon les pays ?
 * Si l’on construit un réseau reliant les as par les décorations partagées, observe-t-on des regroupements structurés par pays ou par périodes du conflit ?
