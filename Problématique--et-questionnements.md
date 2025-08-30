@@ -16,4 +16,14 @@ En conclusion, la démarche permet d'analyser en profondeur le profil des pilote
 * Les as des Alliés et des Puissances centrales appartiennent-ils aux mêmes générations, ou observe-t-on un décalage dans leur profil d’âge à l’entrée en guerre ?
 
 * Quelle est l’évolution dans le temps des remises de décorations (par année du conflit) et varie-t-elle selon les pays ?
+
+
+* Les pilotes de différentes générations (cohortes de naissance) ont-ils tendance à avoir un nombre différent de récompenses ?
+Réseau: 
+
 * Si l’on construit un réseau reliant les as par les décorations partagées, observe-t-on des regroupements structurés par pays ou par périodes du conflit ?
+
+Quels sont les pays les plus centraux dans le réseau des récompenses ?
+
+
+Existe-t-il des groupes de récompenses spécifiques à chaque bloc d'alliance ?
