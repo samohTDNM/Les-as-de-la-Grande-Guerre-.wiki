@@ -1,5 +1,5 @@
 
-## Questions de recherche
+# Questions de recherche
 
 * À quelles générations appartiennent les pilotes de la Première Guerre mondiale ? 
  
@@ -15,7 +15,7 @@
 
 
 
-# Réseau: 
+### Réseau: 
 
 * Si l’on construit un réseau reliant les as par les décorations partagées, observe-t-on des regroupements structurés par pays ou par périodes du conflit ?  
 * Quels sont les pays les plus centraux dans le réseau des récompenses ?  
