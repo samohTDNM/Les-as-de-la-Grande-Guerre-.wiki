@@ -11,7 +11,7 @@ Plus loin, la même démarche sera appliquée à la question des potentiels fact
 
 # **Tables des matières**
 
-[Problématique / Questionnements](https://github.com/samohTDNM/Les-as-de-la-Grande-Guerre-/wiki/Probl%C3%A9matique--et-questionnements)
+[Problématique / Questionnements](https://github.com/samohTDNM/Les-as-de-la-Grande-Guerre-/wiki/Questionnements)
 
 [Liste des as de la Première Guerre mondiale ](https://github.com/samohTDNM/Les-as-de-la-Grande-Guerre-/wiki/Liste-des-as-de-la-Premi%C3%A8re-Guerre-mondiale)
 
