@@ -7,7 +7,7 @@ Ce dépôt a comme objectif d'appliquer à cette liste d'individus plutôt épar
 
 
 L'objectif est de se concentrer principalement sur leur profil, afin de déterminer si un motif particulier se distingue.
-Plus loin, la même démarche sera appliquée à la question des potentiels facteurs régissant leur succès. 
+D'autres questionnement pertinents sont également appliqués à d'autres données correspondantes, notamment les décorations décernées.
 
 # **Tables des matières**
 
