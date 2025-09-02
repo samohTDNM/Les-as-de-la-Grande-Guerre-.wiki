@@ -9,7 +9,7 @@
 
 * Certaines périodes du conflit présentent-elles une surmortalité particulière ?  
 
-* Quelle est l’évolution temporelle des remises de décorations (par année du conflit) et varie-t-elle selon les pays ? 
+* Quelle est l’évolution temporelle des remises de décorations (par année du conflit) ? 
  
 * L’allégeance a-t-elle un impact sur la probabilité de recevoir ou non une récompense ? 
 
