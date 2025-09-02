@@ -21,3 +21,10 @@
 * Quels sont les pays les plus centraux dans le réseau des récompenses ?  
 
 * Existe-t-il des groupes de décorations spécifiques à chaque bloc d’alliance ?
+
+# Aspect des informations à collecter
+* Dates de naissance et de mort
+* Allégeance
+* Décorations reçues
+* Dates auxquelles les décorations ont été décernées
+* Correspondances et réseaux
