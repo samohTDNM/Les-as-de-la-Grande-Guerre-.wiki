@@ -17,10 +17,11 @@
 
 ### Réseau: 
 
-* Si l’on construit un réseau reliant les as par les décorations partagées, observe-t-on des regroupements structurés par pays ou par périodes du conflit ?  
-* Quels sont les pays les plus centraux dans le réseau des récompenses ?  
+* Si l’on construit un réseau reliant les as par les décorations partagées, observe-t-on des regroupements structurés par pays ?  
 
-* Existe-t-il des groupes de décorations spécifiques à chaque bloc d’alliance ?
+* Quelles décorations jouent un rôle de « nœuds centraux » dans le système des récompenses ?
+
+* Existe-t-il des « ensembles typiques » de décorations attribuées conjointement ?
 
 # Aspect des informations à collecter
 * Dates de naissance et de mort
