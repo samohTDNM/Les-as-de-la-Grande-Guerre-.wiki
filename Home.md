@@ -11,7 +11,7 @@ D'autres questionnement pertinents sont également appliqués à d'autres donné
 
 # **Tables des matières**
 
-[Questionnements](https://github.com/samohTDNM/Les-as-de-la-Grande-Guerre-/wiki/Questionnements)
+[Questionnements Wikidata](https://github.com/samohTDNM/Les-as-de-la-Grande-Guerre-/wiki/Questionnements)
 
 [Liste Wikipedia des as de la Première Guerre mondiale  ](https://github.com/samohTDNM/Les-as-de-la-Grande-Guerre-/wiki/Liste-des-as-de-la-Premi%C3%A8re-Guerre-mondiale)
 
