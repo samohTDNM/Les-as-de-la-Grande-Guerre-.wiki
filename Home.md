@@ -23,4 +23,8 @@ D'autres questionnement pertinents sont également appliqués à d'autres donné
 
 [Requête DBpedia](https://github.com/samohTDNM/Les-as-de-la-Grande-Guerre-/wiki/Requ%C3%AAte-DBPedia)
 
+# Serveur Allegrograph
+ 
+Afin de répondre aux questionnements Wikidata, on extrait des données que l'on importe sur un serveur Allegrograph Triplestore dédié. Dans notre cas, l'URL est: https://ag1gha303ygjmx4r.allegrograph.cloud/webview/repositories/As-de-la-Guerre
+
 
