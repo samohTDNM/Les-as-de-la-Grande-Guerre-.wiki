@@ -7,6 +7,8 @@
  
 * Existe-t-il une corrélation entre le pays d’allégeance et le nombre de décorations attribuées ?  
 
+* Observons-nous une corrélation entre certaines cohortes de naissances et allégeances ? 
+
 * Certaines périodes du conflit présentent-elles une surmortalité particulière ?  
 
 * Quelle est l’évolution temporelle des remises de décorations (par année du conflit) ? 
